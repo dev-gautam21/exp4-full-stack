@@ -1,16 +1,93 @@
-# React + Vite
+# 🚀 Experiment 4 – React Portfolio Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is an **extension of Experiment 3** and demonstrates advanced React concepts:
 
-Currently, two official plugins are available:
+- React Router (multi-page navigation)
+- Context API (global state management)
+- useReducer (structured state updates)
+- useMemo (performance optimization)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The project is built as a **Portfolio + Favorites Analytics Dashboard**.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📌 Project Overview
 
-## Expanding the ESLint configuration
+This application allows users to:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- View portfolio information
+- Explore projects
+- Save projects to favorites
+- Track favorites using an analytics dashboard
+- Switch between light and dark themes
+
+The goal of this experiment is to understand scalable React architecture.
+
+---
+
+## 🎯 Experiment 4 Features
+
+### ✔ React Router (Multi-page Application)
+
+Pages included:
+
+- Home
+- Projects
+- Analytics Dashboard
+
+---
+
+### ✔ Context API (Global State)
+
+Global state includes:
+
+- Theme (light / dark)
+- Favorite Projects list
+
+---
+
+### ✔ useReducer
+
+Reducer actions implemented:
+
+- `TOGGLE_THEME`
+- `ADD_FAVORITE`
+- `REMOVE_FAVORITE`
+
+---
+
+### ✔ useMemo
+
+Used for:
+
+- Filtering projects
+- Analytics calculations
+- Optimized rendering
+
+---
+
+## 🧱 Folder Structure
+
+```bash
+src/
+│
+├── components/
+│   ├── Navbar.jsx
+│   ├── CardComponent.jsx
+│   └── ThemeToggle.jsx
+│
+├── context/
+│   └── AppContext.jsx
+│
+├── reducer/
+│   └── appReducer.js
+│
+├── pages/
+│   ├── Home.jsx
+│   ├── Projects.jsx
+│   └── Analytics.jsx
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+
